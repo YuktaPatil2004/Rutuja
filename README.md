@@ -3,10 +3,8 @@ HTML
 <html>
     <head></head>
 <body style="text-align: center;">
-    <h3>GeeksforGeeks logo</h3>
+    <h3>Cloud computing</h3>
     <img src=
-        "https://media.geeksforgeeks.org/wp-content/uploads/geeksforgeeks-13.png"
-         width="420" height="100" 
-         alt="Geeksforgeeks.org">
+        >
 </body>
 </html>
